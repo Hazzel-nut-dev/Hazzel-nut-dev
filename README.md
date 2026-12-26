@@ -1,19 +1,19 @@
 <body>
   <center>
-<h2 align="center">☠️ <i><b>Welcome To My Profile</b></i></h2>
+<h2 align="center">꧁◉<i><b>Welcome To My Profile</b></i>◉꧂</h2>
 
 <div align="center">
   
-![Iron Man](./bagus.jpg)
+![Iron Man](./bagus3.png)
 </dif>
 
-<h2 align="center">☠️ <i><b>About Me</b></i></h2>
+<h2 align="center"><i><b>⫷ About Me ⫸</b></i></h2>
 <div align="center">
   <!-- <img src="https://i.imgur.com/jx17oHT.gif"> -->
 </div>
 
   <div align="center">
-    <img src="./bagus2.jpg" align="right" width="170" height="270">
+    <img src="./bagus.jpg" align="right" width="170" height="250">
   </div>
 
 <dl>
@@ -27,7 +27,7 @@
       Cooking</b></dd>
 </dl>
 <div align="center">
-    <h2>⛓️<i><b>Contact Me</b></i></h2>
+    <h2><i><b>⫷ Contact Me ⫸</b></i></h2>
 </div>
 <p align='center'>
   <a href="@bagusoktapratama@gmail.com"><img src="https://img.shields.io/badge/EMAIL-53b14f?style=for-the-badge"/></a>
@@ -37,7 +37,7 @@
 </p>
 
 <div align="center">
-    <h2>☕ <b><i>Support Me</i></b></h2>
+    <h2>⫷<b><i>Support Me</i></b>⫸</h2>
 </div>
 <div align="center">
   <a href="buymeacoffee.com/alfirmandoz">
@@ -47,7 +47,7 @@
 
 
 <div align="center">
-    <h2>🔥 <i><b>Thanks For Watching</b></i></h2>
+    <h2>꧁◉<i><b>Thanks For Watching</b></i>▣꧂</h2>
 </div>
 <img src="https://count.getloli.com/get/@:Okta-Px-bot?theme=moebooru" alt="Okta-Px-bot" />
 
